@@ -1,6 +1,4 @@
-Welcome to the psy-203 wiki! Use this page to help trouble-shoot any errors. 
-
-## Installation Errors and Problems
+Use this page to help trouble-shoot any errors. 
 
 For many individuals with recently-updated computers, this will go smoothly. However, you may get a few types of errors as you run this code. You should absolutely ask me or your course assistants with questions! Additionally, you may try to troubleshoot, yourself, in a few ways:
 
