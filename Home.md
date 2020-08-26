@@ -1,1 +1,3 @@
-Welcome to the psy-203 wiki!
+Welcome to the wiki for PSY 203.
+
+Have errors? [[Click here|Installation Errors and Problems]] to troubleshoot.
