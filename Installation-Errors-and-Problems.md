@@ -1,4 +1,4 @@
-Use this page to help trouble-shoot any errors. 
+Use this page to help trouble-shoot any errors. As errors come up, I'll add them here.
 
 For many individuals with recently-updated computers, this will go smoothly. However, you may get a few types of errors as you run this code. You should absolutely ask me or your course assistants with questions! Additionally, you may try to troubleshoot, yourself, in a few ways:
 
