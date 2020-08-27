@@ -21,3 +21,5 @@ For many individuals with recently-updated computers, this will go smoothly. How
 ```
 renv::install("rstudio/renv")
 ```
+
+If you have other questions, you might want to look at the page on [[RStudio Cloud]].
