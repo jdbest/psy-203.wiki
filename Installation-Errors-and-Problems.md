@@ -4,7 +4,7 @@ For many individuals with recently-updated computers, this will go smoothly. How
 
 ### General errors
 
-1. If you run into errors like "Error in library(gradethis) : there is no package called 'gradethis'", make sure you've run each line of the code individually. Certainly run the `install.packages()` command for whichever package it is, e.g., `install.packages("remotes")` (don't forget the quotation marks!)
+1. If you run into errors like "Error in library(gradethis) : there is no package called 'gradethis'", make sure you've run each line of the code individually. Certainly run the `install.packages()` command for whichever package it is, e.g., `install.packages("remotes")` or `remotes::install_github("rstudio-education/gradethis")` (don't forget the quotation marks!)
 
 2. If you run into an error like "Error in rmarkdown::run("lab01/intro-to-r.Rmd") : The directory 'lab01' does not exist", this means that the directory you downloaded to is not your working directory. 
 
