@@ -1,6 +1,6 @@
 RStudio Cloud allows you to run R through RStudio in a web browser. It's a great option if you don't have a computer on which you can download and run R. It also syncs between browsers because you're logging in to an account. 
 
-If you're running into installation errors, [[Installation Errors and Problems#In RStudio.Cloud|click here]]. 
+If you're running into installation errors, [[Installation Errors and Problems|click here]]. 
 
 ## File system
 
