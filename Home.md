@@ -2,7 +2,8 @@ Welcome to the wiki for the PSY 203 github page.
 
 ## Labs
 
-* [Lab 1](../../blob/master/01-lab-instructions.md)
+* [Lab 1](../blob/master/01-lab-instructions.md)
+* [Lab 2](../.)
 
 ## Other things to consider
 
