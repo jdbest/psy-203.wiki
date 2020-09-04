@@ -48,7 +48,7 @@ setwd("~/Bard/PSY 203/labs")
 
 The "~" tells R that it's your user directory. 
 
-If you get an error like `Error in setwd("~/this/jdbest") : cannot change working directory`, that likely means that the directory you're trying to set doesn't exist. If you get an error like `Error: unexpected '/' in "setwd(~/"`, you forgot the quotation marks. 
+If you get an error like `Error in setwd("~/this/jdbest") : cannot change working directory`, that likely means that the directory you're trying to set doesn't exist (check that you've spelled everything right!). If you get an error like `Error: unexpected '/' in "setwd(~/"`, you forgot the quotation marks (add them around the path to the directory). 
 
 ## Permanently set your working directory. 
 
