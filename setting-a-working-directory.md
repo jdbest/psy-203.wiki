@@ -28,11 +28,15 @@ First, open RStudio or RStudio Cloud. Then:
 
 2. Navigate to whatever folder you'll be using for this class. (You might want to use something like /yourusername/Bard/PSY 203/labs -- but anything is fine so long as you know where it is.) 
 
+You might want to save the code that prints to the Console for use later---or permanently set your working directory (see below). 
+
 ### Through the File pane
 
 1. In the File pane (section) on the bottom right of RStudio, navigate to the folder you've created for this class. 
 
 2. Click the More button at the top of the pane, then click "Set as Working Directory." 
+
+You might want to save the code that prints to the Console for use later---or permanently set your working directory (see below). 
 
 ### Through code
 
