@@ -1,4 +1,4 @@
-In the first lab, we set the working directory to a specific folder where every lab for this class will live. These instructions help you do that again. 
+In the first lab, we set the working directory to a specific folder where every lab for this class will live. These instructions help you do that again. If you're using [[RStudio Cloud]], follow the instructions on that page instead.
 
 ## What is a working directory? 
 
