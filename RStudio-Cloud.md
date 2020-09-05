@@ -4,7 +4,11 @@ If you're running into installation errors, [[click here|Installation Errors and
 
 ## Files on RStudio Cloud
 
-Files are stored on the cloud, too. When you first log in to a workspace, you'll see the Files tab in the bottom right of the screen. You'll see a small image of a blue cloud, and the words "Cloud > project". Once you change your working directory to "/home/rstudio-user", the Files tab won't also update. 
+Files are stored on the cloud, too. When you first log in to a workspace, you'll see the Files tab in the bottom right of the screen. You'll see a small image of a blue cloud, and the words "Cloud > project". Once you change your working directory to "/home/rstudio-user", the Files tab won't also update. You can change it with the following code:
+
+```
+setwd("/home/rstudio-user")
+```
 
 ### To switch your Files pane to show the working directory, do the following
 
