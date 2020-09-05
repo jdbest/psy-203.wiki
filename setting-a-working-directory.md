@@ -1,4 +1,4 @@
-In the first lab, we set the working directory to a specific folder where every lab for this class will live. These instructions help you do that again. If you're using [[RStudio Cloud]], follow the instructions on that page instead---or, if you took my suggestion, just run this:
+In the first lab, we set the working directory to a specific folder where every lab for this class will live. These instructions help you do that again. If you're using [[RStudio Cloud]] and the code `getwd()` doesn't get you yours, follow the instructions on that page instead---or, if you took my suggestion, just run this:
 
 ```
 setwd("/home/rstudio-user")
