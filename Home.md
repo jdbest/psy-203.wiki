@@ -11,7 +11,7 @@ This wiki links to the labs, but more importantly provides information for commo
 ## Other important links in this wiki.
 
 * You may want to learn more about [[setting a working directory]].
-* Have errors? [[Click here|Installation Errors and Problems]] to troubleshoot.
+* Have errors as you try to install R, RStudio, and the packages? [[Click here|Installation Errors and Problems]] to troubleshoot.
 * You may also have specific questions or errors about working with [[RStudio Cloud]]. 
 * Are you trying to [[export a knitted file from RStudio.Cloud|Exporting in Rstudio.Cloud]]?
-* What are some [[common mistakes and errors]] that you might make in R? 
+* What are some [[common mistakes and errors]] that you might make in R programming?
