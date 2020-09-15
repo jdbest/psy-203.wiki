@@ -22,6 +22,10 @@ This is a list of errors that you are likely to see as you try to run R code. Th
 * If using the chain (`%>%`) from `dplyr` and the `magrittr` package, have you written it correctly? It's a greater than sign `>` sandwiched by two percentages `%`, not a bar `|`, slash, `/`, or anything else. **Fix**: use the chain as `%>%` unless you mean something else!
 * Did you try using the chain `%>%` with a `ggplot()` call? `ggplot2` ADDS layers on using the plus sign `+`. **Fix**: Use a plus sign `+` to add layers and geoms to the initial `ggplot()` call.
 * Are you using a `dplyr` function with the chain (`%>%`) operator, and you're not getting the intended result? Once you name the data frame at the start of the line, you don't name it again. e.g., this is wrong: `dataframe %>% filter(dataframe$variable == "this")` while this is correct: `dataframe %>% filter(variable == "this")`. **Fix**: only name the data frame at the beginning of a set of chains when using `dplyr` functions like `filter()`, `select()`, `mutate()`, or `summarize()`. 
+* Are you misreading [scientific notation](https://www.mathsisfun.com/numbers/scientific-notation.html)? If you're seeing numbers like `1e+42` or `1e-23` these are in scientific notation---the "e" is equivalent to writing 1 &times; 10^42 or 1 &times; 10^-23. Also, do remember that the latter is *very small*. 
+* Did your entire R Markdown document go gray? You've deleted the ``` or put code on the same line as either the ``` or the ```{r} code; nothing else should be on those lines. **Fix**: Scroll up in the R Markdown document till you find the line with the problem, and delete everything after the third tick mark \` or the closing curly bracket }. In the future, be careful to only write code **inside** of the code chunk, and not above or below it. 
+* Do you see a "clock" icon when you try to run code? You likely have code currently running. It might be a tutorial from `learnr`, in which case you should close it or open up a new session of RStudio. **Fix**: Let the code finish running if you know what it was, close the tutorial, or press the "stop sign" icon to interrupt. 
+
 
 ## Some specific errors, and what they might mean
 
@@ -75,6 +79,33 @@ Error in table(VARIABLE) : attempt to make a table with >= 2^31 elements
 ```
 
 You might be trying to create a `table()` of some column in your data frame, but you've probably called the function on the full data frame instead
+
+```
+attempt to use zero-length variable name
+```
+
+Did you include the ``` from the R Markdown document when you ran your code?
+
+```
+cannot open file .* : No such file or directory
+```
+
+Are you in the correct working directory? Check with `getwd()` and [[change it if needed|setting a working directory]].
+
+```
+Error: Problem with `filter()` input `..1`.
+x Input `..1` must be a logical vector, not a double.
+```
+
+You need to use a **logical** statement inside `filter()`. Review in [Lab 2](../blob/master/01-lab-instructions.md).
+
+```
+non-numeric argument to a binary operator
+```
+
+You're trying to do something mathematical (like adding!) with something that isn't a number. For example, you might get this error if you ran `5 - "five"`. R doesn't know this is 0! 
+
+
 
 ## Links
 
