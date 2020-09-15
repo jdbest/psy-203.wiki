@@ -2,10 +2,13 @@ This is a list of errors that you are likely to see as you try to run R code. Th
 
 ## Most common mistakes that you should be on the lookout for:
 
-* Are you missing _quotation marks_? (e.g., are you trying to refer to a character string---a word or letters that isn't a variable?) **Fix**: try adding them. 
-* Should you **not** have _quotation marks_? Are you trying to refer to a variable? Most of the time, you want to refer to a variable without quotation marks in the parentheses of a function. **Fix**: remove the quotation marks. 
-* Did you copy the code from chat or an email? It's possible that you've got "curly quotes," meant to look pretty---but not what R is expecting! These are examples of curly quotes: &ldquo; and &rdquo;, \`, &lsquo; and &rsquo;. Fix: retype the quotation marks so they look like ' for single quotes or " for double quotes. 
-* Did you copy the code from chat or an email? It's possible that you accidentally copied a line break that threw an error. **How you'll know**: "Error: unexpected input in " (your code). If you press up in the console to view your history, you'll see a red-highlighted middot (&middot;). **Fix**: delete the red-highlighted middot and re-run your code.
+* Sometimes you're not sure about whether something should be in quotation marks:
+    * Are you missing quotation marks? (e.g., are you trying to refer to a character string---a word or letters that isn't a variable?) **Fix**: try adding them. 
+    * Should you **not** have quotation marks? Are you trying to refer to a variable? Most of the time, you want to refer to a variable without quotation marks in the parentheses of a function. **Fix**: remove the quotation marks. 
+    * Generally speaking, functions (like `c()` or `ggplot()` or `select()`) should not have quotation marks, and neither should variables, but basic text (character strings) should. 
+* Did you copy the code from chat or an email? Sometimes that leads to errors because of formatting:
+    It's possible that you've got "curly quotes," meant to look pretty---but not what R is expecting! These are examples of curly quotes: &ldquo; and &rdquo;, \`, &lsquo; and &rsquo;. Fix: retype the quotation marks so they look like ' for single quotes or " for double quotes. 
+    * It's possible that you accidentally copied a line break that threw an error. **How you'll know**: "Error: unexpected input in " (your code). If you press up in the console to view your history, you'll see a red-highlighted middot (&middot;). **Fix**: delete the red-highlighted middot and re-run your code.
 * RStudio tries to automatically close quotes and parentheses, but we can still mess this up:
     * Are there open parentheses ( that are not closed )? **Fix**: close the parentheses.
     * Are there open quotation marks that are not closed? **Fix**: close any quotation marks. 
