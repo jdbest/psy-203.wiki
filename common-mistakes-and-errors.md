@@ -11,7 +11,7 @@ Many other folks have compiled lists of common errors in R, and this list is ind
 
 * Are you missing _quotation marks_? (e.g., are you trying to refer to a character string---a word or letters that isn't a variable?) Maybe try adding them.
 * Should you **not** have _quotation marks_? Are you trying to refer to a variable? Most of the time, you want to refer to a variable without quotation marks in the parentheses of a function.
-* Did you copy the code from chat or an email? It's possible that 
+* Did you copy the code from chat or an email? It's possible that you've got "curly quotes," meant to look pretty---but not what R is expecting! These are examples of curly quotes: &#8220;, &ldquo;, \`
 * Are there open parentheses ( that are not closed )? 
 * Are there open quotation marks that are not closed?
 * Is there a comma between each of the arguments (e.g., `data.frame(x = 1, y = 2)`) but no *extra* commas (e.g., `data.frame(x = 1, y = 2, )`, where the final comma will result in the error "argument is missing, with no default") 
