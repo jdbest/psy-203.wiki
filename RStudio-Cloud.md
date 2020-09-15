@@ -18,11 +18,13 @@ At the top right of the pane, you'll see an R in a cube and a "...". Click the .
 
 In the top-level menu, click the *Tools* > *Global Options*. A dialog will appear. Under General Settings (the first thing that shows up), you'll see "Default Directory (when not in a project):" Click *Browse...*, and then the ... at the top right of the dialog. Again, type a ~ and click okay. Click Choose. Click OK.
 
-### To save a file from RStudio.Cloud to your computer
+### To save a file from RStudio.Cloud to your computer (cf. [[Exporting in Rstudio.Cloud]])
 
-1. In the Files pane, click the checkbox next to the relevant file or folder. 
+1. In the Files pane, click the checkbox to the left of the relevant file or folder. 
 2. In the same pane, look up to the menu that has a blue gear and says _More ▼_. Click that, and then click _Export_.
 3. Click Download.
+
+You'll then need to find the file on your own computer---probably in your downloads folder.
 
 *Note that if you are working on files within RStudio Cloud, you must save them first and then export them to your own computer.*
 
