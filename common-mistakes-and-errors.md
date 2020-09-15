@@ -123,9 +123,15 @@ data.frame(x = c(1,2,3),
            y = c(4,5))
 ```
 
-... which would highlight the error!---you have three items in x, but only two in y. 
+... which would highlight the error!---"arguments imply differing number of rows"---you have three items in x, but only two in y. 
 
 2. If you **do** run into an error, run your code a bit at a time. For example, in a series of chained statements using the `%>%` chain, you might run the first one, then add in the second bit, and then the third. At each step, does it look like you think it should?
+
+3. **Rubber duck debugging**: Explain what's wrong to an inanimate object. If that feels too weird, write me an email explaining, in detail, what's wrong. The process of explaining the error frequently helps to resolve the error. 
+
+4. Take a break and come back to it. (Or: go back a step and then come back to it.) 
+
+
 ## Errors not covered here.
 
 Looking through this didn't help? Try one of the following:
