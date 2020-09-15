@@ -133,6 +133,23 @@ data.frame(x = c(1,2,3),
 
 5. Open up the data---click on the variable name in the Environment pane and take a look, or use the `str(DATANAME)` command. Is the variable the one you think you're using? 
 
+## Common errors in knitting a document
+
+* Make sure to load your packages at the top.
+* When you wrote your code, it might not have been in order. But knitting a document *only* runs your code, in order. 
+* Errors in your code? It won't knit. Some errors (e.g., writing `5 + 5` instead of `5 + 6`) obviously are "wrong" but R won't have problems. But many of the above errors will give you an issue. That's okay! If they do, you can fix the errors and knit again. If you can't fix the errors, then you can try commenting out your code -- use a # before each line, like so: 
+
+```r
+# this code doesn't work:
+# data.frame(c(4,5,,3))
+```
+
+By definition, R won't try to run comments as code, so the document will work fine. 
+
+* If you're loading a package, make sure you load it before using any of the functions from it!
+
+I'll add more here as they come up.
+
 ## Errors not covered here.
 
 Looking through this didn't help? Try one of the following:
