@@ -1,5 +1,7 @@
 This is a list of errors that you are likely to see as you try to run R code. This is *not* where you will find information on [[installation errors|Installation errors and problems]] that you might run into as you try to get R, RStudio, and the first lab running.
 
+You're welcome to read through this; it should also be searchable in the box at the right of this text.
+
 ## Most common mistakes that you should be on the lookout for:
 
 * Sometimes you're not sure about whether something should be in quotation marks:
@@ -36,7 +38,7 @@ In the below examples, words in all-caps refer to something you might see, e.g, 
 > Error: object 'VARIABLE' not found
 ```
 
-You asked R to do something with a variable that doesn't exist. If you're pretty sure it *does* exist, is it possible that it's a column inside of a data frame? In that case, be sure to name the data frame before using the column, with `DATAFRAME$COLUMN` or with `dplyr` methods like `DATAFRAME %>% select(COLUMN)`
+You asked R to do something with a variable that doesn't exist. If you're pretty sure it *does* exist, is it possible that it's a column inside of a data frame? In that case, be sure to name the data frame before using the column, with `DATAFRAME$COLUMN` or with `dplyr` methods like `DATAFRAME %>% select(COLUMN)` -- in the latter case, are you missing a chain (`%>%`)? 
 
 ```
 argument is missing, with no default
@@ -106,6 +108,24 @@ non-numeric argument to a binary operator
 
 You're trying to do something mathematical (like adding!) with something that isn't a number. For example, you might get this error if you ran `5 - "five"`. R doesn't know this is 0! 
 
+## Some troubleshooting suggestions
+
+1. Before assigning a value to a variable with `<-`, check to see that the code works. e.g., before writing
+```r
+newdataframe <- data.frame(x = c(1,2,3),
+                           y = c(4,5))
+```
+
+You could simply run
+
+```r
+data.frame(x = c(1,2,3),
+           y = c(4,5))
+```
+
+... which would highlight the error!---you have three items in x, but only two in y. 
+
+2. If you **do** run into an error, run your code a bit at a time. For example, in a series of chained statements using the `%>%` chain, you might run the first one, then add in the second bit, and then the third. At each step, does it look like you think it should?
 ## Errors not covered here.
 
 Looking through this didn't help? Try one of the following:
