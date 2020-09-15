@@ -22,7 +22,40 @@ This is a list of errors that you are likely to see as you try to run R code. Th
 * If using the chain (`%>%`) from `dplyr` and the `magrittr` package, have you written it correctly? It's a greater than sign `>` sandwiched by two percentages `%`, not a bar `|`, slash, `/`, or anything else. **Fix**: use the chain as `%>%` unless you mean something else!
 * Did you try using the chain `%>%` with a `ggplot()` call? `ggplot2` ADDS layers on using the plus sign `+`. **Fix**: Use a plus sign `+` to add layers and geoms to the initial `ggplot()` call.
 
-## Some specific, named errors, and what they might mean
+## Some specific errors, and what they might mean
+
+In the below examples, "name" is a stand-in for what you might see.
+
+```r
+> Error: object 'name' not found
+```
+
+You asked R to do something with a variable that doesn't exist. 
+
+```r
+argument is missing, with no default
+```
+
+You *either* tried running a function that needs more information (e.g., running `mean()` without anything in the parentheses), **or** you tried running a function with a trailing comma (e.g., running `data.frame(x = 1, y = 2, )`). 
+
+```r
+argument 3 is empty
+```
+
+You have an extra comma in your code, e.g., `c(1,2,)`
+
+```r
+Parsed with column specification:
+... 
+```
+
+This is not an error; this is just `read_csv()` from the package `readr` telling you how it read the data.
+
+```r
+Error in FUNCTION : could not find function "FUNCTION"
+```
+
+You have either misspelled the function name or, if it is spelled correctly, you have not yet loaded the package that it comes from. Try running `library(PACKAGENAME)` with the all-caps text replaced with the name of the package, e.g., `ggplot2` or `dplyr`.
 
 
 
