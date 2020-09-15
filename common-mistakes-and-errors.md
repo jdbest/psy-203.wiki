@@ -22,7 +22,8 @@ Many other folks have compiled lists of common errors in R, and this list is ind
 * Does the variable you're referring to *exist*? Have you created it yet and saved it to the environment? (Or is it something you used before, but not currently.) **Fix**: look in the Environment pane and see if the variable exists. Alternatively, run the name alone in the Console: does something print out? If not, you have not yet defined the variable. 
 * If you're making a comparison (e.g., greater than, less than, equivalent to): are you using the right relational operator? Remember that you say "equivalent to" with two equal signs `==`, not just one. **Fix**: Use the correct comparison operator. 
 * Is code currently running? If you're using a tutorial or have code running, you will see a red stop sign in the top-right of the Console. That means code is running! **Fix**: Close the tutorial if you want to run other code. Alternatively, hit the stop sign. 
-* If using the chain (`%>%`) from `dplyr` and the `magrittr` package, have you written it correctly? It's a greater than sign `>` sandwiched by two percentages `%`, not a bar `|`, slash, `/`, or anything else. 
+* If using the chain (`%>%`) from `dplyr` and the `magrittr` package, have you written it correctly? It's a greater than sign `>` sandwiched by two percentages `%`, not a bar `|`, slash, `/`, or anything else. **Fix**: use the chain as `%>%` unless you mean something else!
+* Did you try using the chain `%>%` with a `ggplot()` call? `ggplot2` ADDS layers on using the plus sign `+`. **Fix**: Use a plus sign `+` to add layers and geoms to the initial `ggplot()` call.
 
 ## Some specific, named errors, and what they might mean
 
