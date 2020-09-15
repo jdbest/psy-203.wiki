@@ -1,2 +1,22 @@
 This is a list of errors that you are likely to see as you try to run R code. This is *not* where you will find information on [[installation errors|Installation errors and problems]] that you might run into as you try to get R, RStudio, and the first lab running.
 
+## Links
+
+Many other folks have compiled lists of common errors in R, and this list is indebted to them. Here are two; I will add others as I find them:
+
+* Wendy Huynh's *R for Graduate Students* has a page on [troubleshooting](https://bookdown.org/yih_huynh/Guide-to-R-Book/trouble.html)
+* The `argh` [package](https://github.com/ColinFay/argh) tries to explicate common errors in R
+
+## Most common mistakes that you should be on the lookout for:
+
+* Are you missing _quotation marks_? (e.g., are you trying to refer to a character string---a word or letters that isn't a variable?) Maybe try adding them.
+* Should you **not** have _quotation marks_? Are you trying to refer to a variable? Most of the time, you want to refer to a variable without quotation marks in the parentheses of a function.
+* Did you copy the code from chat or an email? It's possible that 
+* Are there open parentheses ( that are not closed )? 
+* Are there open quotation marks that are not closed?
+* Is there a comma between each of the arguments (e.g., `data.frame(x = 1, y = 2)`) but no *extra* commas (e.g., `data.frame(x = 1, y = 2, )`, where the final comma will result in the error "argument is missing, with no default") 
+* Are the functions spelled correctly? Are the variable names spelled correctly?
+* Are you capitalizing where you should not be? (or vice versa)
+* Are you in the right working directory? Try running `getwd()` to check.
+* Does the variable you're referring to *exist*? Have you created it yet and saved it to the environment? (Or is it something you used before, but not currently.) 
+* If you're making a comparison (e.g., greater than, less than, equivalent to): are you using the right relational operator? Remember that you say "equivalent to" with two equal signs `==`, not just one.
