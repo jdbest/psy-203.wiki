@@ -21,43 +21,60 @@ This is a list of errors that you are likely to see as you try to run R code. Th
 * Is code currently running? If you're using a tutorial or have code running, you will see a red stop sign in the top-right of the Console. That means code is running! **Fix**: Close the tutorial if you want to run other code. Alternatively, hit the stop sign. 
 * If using the chain (`%>%`) from `dplyr` and the `magrittr` package, have you written it correctly? It's a greater than sign `>` sandwiched by two percentages `%`, not a bar `|`, slash, `/`, or anything else. **Fix**: use the chain as `%>%` unless you mean something else!
 * Did you try using the chain `%>%` with a `ggplot()` call? `ggplot2` ADDS layers on using the plus sign `+`. **Fix**: Use a plus sign `+` to add layers and geoms to the initial `ggplot()` call.
+* Are you using a `dplyr` function with the chain (`%>%`) operator, and you're not getting the intended result? Once you name the data frame at the start of the line, you don't name it again. e.g., this is wrong: `dataframe %>% filter(dataframe$variable == "this")` while this is correct: `dataframe %>% filter(variable == "this")`. **Fix**: only name the data frame at the beginning of a set of chains when using `dplyr` functions like `filter()`, `select()`, `mutate()`, or `summarize()`. 
 
 ## Some specific errors, and what they might mean
 
-In the below examples, "name" is a stand-in for what you might see.
+In the below examples, words in all-caps refer to something you might see, e.g, the name of a variable or function.
 
-```r
-> Error: object 'name' not found
+```
+> Error: object 'VARIABLE' not found
 ```
 
-You asked R to do something with a variable that doesn't exist. 
+You asked R to do something with a variable that doesn't exist. If you're pretty sure it *does* exist, is it possible that it's a column inside of a data frame? In that case, be sure to name the data frame before using the column, with `DATAFRAME$COLUMN` or with `dplyr` methods like `DATAFRAME %>% select(COLUMN)`
 
-```r
+```
 argument is missing, with no default
 ```
 
 You *either* tried running a function that needs more information (e.g., running `mean()` without anything in the parentheses), **or** you tried running a function with a trailing comma (e.g., running `data.frame(x = 1, y = 2, )`). 
 
-```r
+```
 argument 3 is empty
 ```
 
 You have an extra comma in your code, e.g., `c(1,2,)`
 
-```r
+```
 Parsed with column specification:
 ... 
 ```
 
 This is not an error; this is just `read_csv()` from the package `readr` telling you how it read the data.
 
-```r
+```
 Error in FUNCTION : could not find function "FUNCTION"
 ```
 
 You have either misspelled the function name or, if it is spelled correctly, you have not yet loaded the package that it comes from. Try running `library(PACKAGENAME)` with the all-caps text replaced with the name of the package, e.g., `ggplot2` or `dplyr`.
 
+```
+$ operator is invalid for atomic vectors
+```
 
+You're using the `$` to try to select data from a vector---not a data frame; there aren't named variables here. You need to use the classic subsetting we learned in [Lab 1](../blob/master/01-lab-instructions.md). Example: if `x <- c("a", "b", "c")`, you can call `x[2]` to get the answer "b", but you cannot call `x$b` without getting this error. 
+
+```
+invalid (do_set) left-hand side to assignment
+```
+
+You've used `->` instead of the assignment operator, `<-`
+
+```
+Error in table(VARIABLE) : attempt to make a table with >= 2^31 elements
+```
+
+You might be trying to create a `table()` of some column in your data frame, but you've probably called the function on the full data frame instead
 
 ## Links
 
