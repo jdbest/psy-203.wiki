@@ -1,20 +1,14 @@
 This is a list of errors that you are likely to see as you try to run R code. This is *not* where you will find information on [[installation errors|Installation errors and problems]] that you might run into as you try to get R, RStudio, and the first lab running.
 
-## Links
-
-Many other folks have compiled lists of common errors in R, and this list is indebted to them. Here are two; I will add others as I find them:
-
-* Wendy Huynh's *R for Graduate Students* has a page on [troubleshooting](https://bookdown.org/yih_huynh/Guide-to-R-Book/trouble.html)
-* The `argh` [package](https://github.com/ColinFay/argh) tries to explicate common errors in R
-
 ## Most common mistakes that you should be on the lookout for:
 
 * Are you missing _quotation marks_? (e.g., are you trying to refer to a character string---a word or letters that isn't a variable?) **Fix**: try adding them. 
 * Should you **not** have _quotation marks_? Are you trying to refer to a variable? Most of the time, you want to refer to a variable without quotation marks in the parentheses of a function. **Fix**: remove the quotation marks. 
 * Did you copy the code from chat or an email? It's possible that you've got "curly quotes," meant to look pretty---but not what R is expecting! These are examples of curly quotes: &ldquo; and &rdquo;, \`, &lsquo; and &rsquo;. Fix: retype the quotation marks so they look like ' for single quotes or " for double quotes. 
 * Did you copy the code from chat or an email? It's possible that you accidentally copied a line break that threw an error. **How you'll know**: "Error: unexpected input in " (your code). If you press up in the console to view your history, you'll see a red-highlighted middot (&middot;). **Fix**: delete the red-highlighted middot and re-run your code.
-* Are there open parentheses ( that are not closed )? **Fix**: close the parentheses.
-* Are there open quotation marks that are not closed? **Fix**: close any quotation marks. 
+* RStudio tries to automatically close quotes and parentheses, but we can still mess this up:
+    * Are there open parentheses ( that are not closed )? **Fix**: close the parentheses.
+    * Are there open quotation marks that are not closed? **Fix**: close any quotation marks. 
 * Is there a comma between each of the arguments (e.g., `data.frame(x = 1, y = 2)`) but no *extra* commas (e.g., `data.frame(x = 1, y = 2, )`, where the final comma will result in the error "argument is missing, with no default") **Fix**: insert commas between all arguments. Remove extraneous commas. 
 * Are the functions spelled correctly? Are the variable names spelled correctly? **Fix**: Spell everything correctly. 
 * Are you capitalizing where you should not be? (Or vice versa.) **Fix**: Use lower-case variable names wherever possible. 
@@ -27,3 +21,11 @@ Many other folks have compiled lists of common errors in R, and this list is ind
 
 ## Some specific, named errors, and what they might mean
 
+
+
+## Links
+
+Many other folks have compiled lists of common errors in R, and this list is indebted to them. Here are two; I will add others as I find them:
+
+* Wendy Huynh's *R for Graduate Students* has a page on [troubleshooting](https://bookdown.org/yih_huynh/Guide-to-R-Book/trouble.html)
+* The `argh` [package](https://github.com/ColinFay/argh) tries to explicate common errors in R
