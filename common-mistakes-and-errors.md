@@ -25,6 +25,7 @@ This is a list of errors that you are likely to see as you try to run R code. Th
 * Are you misreading [scientific notation](https://www.mathsisfun.com/numbers/scientific-notation.html)? If you're seeing numbers like `1e+42` or `1e-23` these are in scientific notation---the "e" is equivalent to writing 1 &times; 10^42 or 1 &times; 10^-23. Also, do remember that the latter is *very small*. 
 * Did your entire R Markdown document go gray? You've deleted the ``` or put code on the same line as either the ``` or the ```{r} code; nothing else should be on those lines. **Fix**: Scroll up in the R Markdown document till you find the line with the problem, and delete everything after the third tick mark \` or the closing curly bracket }. In the future, be careful to only write code **inside** of the code chunk, and not above or below it. 
 * Do you see a "clock" icon when you try to run code? You likely have code currently running. It might be a tutorial from `learnr`, in which case you should close it or open up a new session of RStudio. **Fix**: Let the code finish running if you know what it was, close the tutorial, or press the "stop sign" icon to interrupt. 
+* A bunch of code printed to the console rather than anything happening. **Fix**: make sure that there are parentheses. Without the parentheses, R interprets this as you wanting the code behind the function. 
 
 
 ## Some specific errors, and what they might mean
@@ -105,7 +106,13 @@ non-numeric argument to a binary operator
 
 You're trying to do something mathematical (like adding!) with something that isn't a number. For example, you might get this error if you ran `5 - "five"`. R doesn't know this is 0! 
 
+## Errors not covered here.
 
+Looking through this didn't help? Try one of the following:
+
+* Look up the help for the relevant function. You can always look---even if the help is somewhat confusing. Search `help(FUNCTION)` with your FUNCTION of interest. 
+* Google it. Copy the error into your favorite search engine and see whether that helps. (Drop your variable names from the search for more general searches.)
+* Look on Stack Overflow. We'll go over posting there, later in the semester.
 
 ## Links
 
