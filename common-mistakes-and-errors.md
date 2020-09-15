@@ -131,6 +131,7 @@ data.frame(x = c(1,2,3),
 
 4. Take a break and come back to it. (Or: go back a step and then come back to it.) 
 
+5. Open up the data---click on the variable name in the Environment pane and take a look, or use the `str(DATANAME)` command. Is the variable the one you think you're using? 
 
 ## Errors not covered here.
 
