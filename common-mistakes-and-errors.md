@@ -125,13 +125,15 @@ data.frame(x = c(1,2,3),
 
 ... which would highlight the error!---"arguments imply differing number of rows"---you have three items in x, but only two in y. 
 
-2. If you **do** run into an error, run your code a bit at a time. For example, in a series of chained statements using the `%>%` chain, you might run the first one, then add in the second bit, and then the third. At each step, does it look like you think it should?
+2. If you **do** run into an error, run your code a bit at a time. For example, in a series of chained statements using the `%>%` chain, you might run the first one, then add in the second bit, and then the third. At each step, does it look like you think it should? Alternatively, comment out code that isn't working to make sure everything *else* works. 
 
 3. **Rubber duck debugging**: Explain what's wrong to an inanimate object. If that feels too weird, write me an email explaining, in detail, what's wrong. The process of explaining the error frequently helps to resolve the error. 
 
 4. Take a break and come back to it. (Or: go back a step and then come back to it.) 
 
 5. Open up the data---click on the variable name in the Environment pane and take a look, or use the `str(DATANAME)` command. Is the variable the one you think you're using? 
+
+6. Start with code that already works. I frequently give you code in the tutorials and exercises, and you've written your own code... did it work? Well, go back to that, and try to adapt it to your current problem. It's better to start with an existing structure that you know works as you'd expect. 
 
 ## Common errors in knitting a document
 
