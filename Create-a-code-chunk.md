@@ -4,7 +4,7 @@ Insert one through a keyboard shortcut or by using the Insert menu. Either way, 
 
 ## Using a keyboard shortcut
 
-* On a PC: press CTRL + ALT + I
+* On a PC: press Ctrl + Alt + I
 * On a Mac: press Command (&#8984;) + Option (&#x2325;) + I
 
 ## Using the Insert menu
