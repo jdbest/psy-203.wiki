@@ -11,6 +11,8 @@ This wiki links to the labs, but more importantly provides information for commo
 * [Lab 5](../blob/master/05-lab-instructions.md)
 * [Lab 6](../blob/master/06-lab-instructions.md)
 * [Lab 7](../blob/master/07-lab-instructions.md)
+* [Lab 8](../blob/master/08-lab-instructions.md)
+* [Lab 9](../blob/master/09-lab-instructions.md)
 
 ## Other important links in this wiki.
 
